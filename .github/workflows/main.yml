@@ -33,7 +33,7 @@ jobs:
         run: dotnet build ShoppingList/ShoppingList.csproj -f net10.0-windows10.0.19041.0 -c Release
 
       - name: Опубликовать Windows-версию
-        run: dotnet publish ShoppingList/ShoppingList.csproj -f net10.0-windows10.0.19041.0 -c Release -r win-x64 --self-contained true -p:WindowsPackageType=None -p:WindowsAppSDKSelfContained=true -o publish
+        run: dotnet publish ShoppingList/ShoppingList.csproj -f net10.0-windows10.0.19041.0 -c Release -p:WindowsPackageType=None -p:RuntimeIdentifierOverride=win10-x64 -p:SelfContained=true -p:WindowsAppSDKSelfContained=true -o publish
 
       - name: Загрузить сборку как артефакт
         uses: actions/upload-artifact@v4
