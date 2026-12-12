@@ -85,7 +85,7 @@ public class TaskItemViewModel : ObservableObject
         }
     }
 
-    /// <summary>Текст кнопки раскрытия подзадач, например «▸ 1/3».</summary>
+    
     public string SubtasksButtonText
     {
         get

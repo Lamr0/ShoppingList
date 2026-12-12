@@ -77,7 +77,7 @@ public class DatabaseService : IDatabaseService, IDisposable
     {
         _connection.Execute(
             "UPDATE Tasks SET Title = @Title, IsDone = @IsDone, CategoryId = @CategoryId " +
-            "WHERE Id = @Id",
+            "WHERE Id = @Id", 
             new { task.Title, task.IsDone, task.CategoryId, task.Id });
     }
 
